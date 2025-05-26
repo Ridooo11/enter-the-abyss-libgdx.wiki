@@ -98,7 +98,7 @@ Las mazmorras estarán divididas por secciones (salas), en estas salas se encont
 
 
 ## PNJs (Personajes No Jugables)
-- **Enemigos:**Pueden representar una amenaza para el jugador y deben ser derrotados.
+- **Enemigos:** Pueden representar una amenaza para el jugador y deben ser derrotados.
 - **Jefes o bosses:** Van a ser el desafío final de la mazmorra.
 - **Vendedor:** Maneja la tienda, permitiendo comprar armas y mejorar al personaje.
 
