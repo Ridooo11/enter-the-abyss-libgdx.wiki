@@ -3,5 +3,5 @@
 
 Se crearon 2 repositorios distintos, uno para la version de `servidor` y otro para la version del `cliente`.
 
-* [Carpeta Servidor](https://github.com/MARCOLIO06/Carpeta_Servidor)
-* [Carpeta Cliente](https://github.com/MARCOLIO06/Carpeta_Cliente)
+* [Carpeta Servidor](https://github.com/Ridooo11/enter-the-abyss-server)
+* [Carpeta Cliente](https://github.com/Ridooo11/enter-the-abyss-client)
