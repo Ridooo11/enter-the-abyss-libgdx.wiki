@@ -67,7 +67,6 @@ Este enfoque visual no solo hace que el juego sea visualmente atractivo, sino qu
 
 ## Controles del Juego
 - **Movimiento:** Las teclas de flechas (↑, ↓, ←, →) o las teclas W, A, S, D para mover al personaje en las cuatro direcciones.
-- **Rodar:** Con click derecho el personaje va a rodar, esto le permite esquivar los ataques de los enemigos. 
 - **Ataque:** La tecla Espacio o clic izquierdo para atacar a enemigos con el arma.
 - **Menú de Pausa:** La tecla Esc abre el menú de pausa, permitiendo acceder a opciones de configuración, guardar el juego, etc.
 - **Interfaz tienda:** Se deberá estar cerca y apretar la tecla E para interactuar con el vendedor.
