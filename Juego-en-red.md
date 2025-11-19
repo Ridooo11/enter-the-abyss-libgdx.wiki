@@ -1,5 +1,4 @@
-# Base "terminada"
-**Falta poner en red**. 
+# Base terminada
 
 Se crearon 2 repositorios distintos, uno para la version de `servidor` y otro para la version del `cliente`.
 
